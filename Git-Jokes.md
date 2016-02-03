@@ -1,1 +1,1 @@
-What did one gamer say to the other? Git gud.
+1. What did one gamer say to the other? Git gud.
