@@ -2,3 +2,4 @@
 2. https://github.com/EugeneKay/git-jokes
 3. What did the racecar driver do with his car? Git init.
 4. May the forks be with you.
+5. I would use git for my version control...but i'm afraid of commitment...:(
