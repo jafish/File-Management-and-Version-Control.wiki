@@ -1,2 +1,3 @@
 1. What did one gamer say to the other? Git gud.
 2. https://github.com/EugeneKay/git-jokes
+3. What did the racecar driver do with his car? Git init.
