@@ -1,0 +1,1 @@
+Read (and take notes in your notes text file) chapters 1-3 of the *Git for Humans* book.
